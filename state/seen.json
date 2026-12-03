@@ -2,6 +2,8 @@
  "seen": {
   "claude-blog": [
    "/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+   "/resources/articles/new-ways-to-build-with-claude-on-aws",
+   "/resources/articles/claude-managed-agents-for-amazon-bedrock",
    "/resources/articles/claude-projects-beta-on-team-and-enterprise",
    "/resources/articles/claude-mythos-5-2-in-aws-govcloud",
    "/resources/articles/install-as-app",
@@ -40,6 +42,7 @@
   "anthropic-news": [
    "/news/public-benefit-fund",
    "/news/s1-sec",
+   "/news/joint-statement-post-quantum-cryptography",
    "/news/ipo-close",
    "/news/anthropic-prices-initial-public-offering",
    "/news/roadshow-launch",
@@ -310,6 +313,7 @@
    "May 10, 2024"
   ],
   "claude-code": [
+   "v2.1.335",
    "v2.1.334",
    "v2.1.333",
    "v2.1.332",
@@ -348,13 +352,14 @@
    "v2.1.293"
   ],
   "hackernews": [
-   "50698797",
-   "50693649",
    "50717029",
    "50707834",
-   "50691466",
+   "50735572",
    "50701252",
    "50716345",
+   "50698797",
+   "50693649",
+   "50691466",
    "50692564",
    "50676390",
    "50664325",
