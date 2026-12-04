@@ -355,9 +355,9 @@
    "v2.1.293"
   ],
   "hackernews": [
-   "50717029",
    "50754549",
    "50735572",
+   "50717029",
    "50716345",
    "50707834",
    "50701252",
@@ -410,7 +410,7 @@
  "fails": {
   "claude-blog": 0,
   "anthropic-news": 0,
-  "apps-notes": 1,
+  "apps-notes": 2,
   "api-notes": 0,
   "claude-code": 0,
   "hackernews": 0,
