@@ -138,6 +138,7 @@
    "August 1, 2025"
   ],
   "api-notes": [
+   "December 4, 2026",
    "December 3, 2026",
    "December 1, 2026",
    "November 30, 2026",
@@ -315,6 +316,7 @@
    "May 10, 2024"
   ],
   "claude-code": [
+   "v2.1.337",
    "v2.1.336",
    "v2.1.335",
    "v2.1.334",
@@ -355,6 +357,7 @@
    "v2.1.293"
   ],
   "hackernews": [
+   "50764475",
    "50754549",
    "50735572",
    "50717029",
@@ -410,7 +413,7 @@
  "fails": {
   "claude-blog": 0,
   "anthropic-news": 0,
-  "apps-notes": 2,
+  "apps-notes": 3,
   "api-notes": 0,
   "claude-code": 0,
   "hackernews": 0,
