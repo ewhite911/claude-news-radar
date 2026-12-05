@@ -43,6 +43,7 @@
   "anthropic-news": [
    "/news/public-benefit-fund",
    "/news/s1-sec",
+   "/news/joint-statement-cryptography",
    "/news/joint-statement-post-quantum-cryptography",
    "/news/ipo-close",
    "/news/anthropic-prices-initial-public-offering",
@@ -359,6 +360,9 @@
   "hackernews": [
    "50764475",
    "50754549",
+   "50773686",
+   "50775641",
+   "50777628",
    "50735572",
    "50717029",
    "50716345",
@@ -413,7 +417,7 @@
  "fails": {
   "claude-blog": 0,
   "anthropic-news": 0,
-  "apps-notes": 5,
+  "apps-notes": 6,
   "api-notes": 0,
   "claude-code": 0,
   "hackernews": 0,
