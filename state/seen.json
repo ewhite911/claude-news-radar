@@ -41,8 +41,6 @@
    "/resources/articles/claude-models-on-google-cloud-anthropic-managed"
   ],
   "anthropic-news": [
-   "/news/public-benefit-fund",
-   "/news/s1-sec",
    "/news/joint-statement-cryptography",
    "/news/joint-statement-post-quantum-cryptography",
    "/news/ipo-close",
@@ -50,9 +48,11 @@
    "/news/roadshow-launch",
    "/news/ai-for-science-expands-foundations-research-institutions",
    "/news/expanding-partnership-gsa",
+   "/news/s1-sec",
    "/news/donating-agent-skills-to-the-agentic-ai-foundation",
    "/news/open-call-guest-investigators-life-sciences",
    "/news/christopher-stubbs-joins-long-term-benefit-trust",
+   "/news/public-benefit-fund",
    "/news/an-update-on-independent-evaluators",
    "/news/2026-us-midterms",
    "/news/singapore-office-opening",
@@ -359,6 +359,7 @@
   ],
   "hackernews": [
    "50764475",
+   "50778976",
    "50754549",
    "50773686",
    "50775641",
@@ -417,7 +418,7 @@
  "fails": {
   "claude-blog": 0,
   "anthropic-news": 0,
-  "apps-notes": 7,
+  "apps-notes": 8,
   "api-notes": 0,
   "claude-code": 0,
   "hackernews": 0,
