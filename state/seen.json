@@ -417,7 +417,7 @@
  "fails": {
   "claude-blog": 0,
   "anthropic-news": 0,
-  "apps-notes": 6,
+  "apps-notes": 7,
   "api-notes": 0,
   "claude-code": 0,
   "hackernews": 0,
