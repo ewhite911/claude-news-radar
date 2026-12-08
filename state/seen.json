@@ -2,6 +2,7 @@
  "seen": {
   "claude-blog": [
    "/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+   "/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
    "/resources/articles/understanding-the-business-value-of-claude-code",
    "/resources/articles/new-ways-to-build-with-claude-on-aws",
    "/resources/articles/claude-managed-agents-for-amazon-bedrock",
@@ -317,6 +318,7 @@
    "May 10, 2024"
   ],
   "claude-code": [
+   "v2.1.339",
    "v2.1.337",
    "v2.1.336",
    "v2.1.335",
@@ -359,11 +361,11 @@
   ],
   "hackernews": [
    "50788769",
-   "50764475",
    "50778976",
    "50773686",
    "50775641",
    "50777628",
+   "50764475",
    "50754549",
    "50755200",
    "50735572",
@@ -420,7 +422,7 @@
  "fails": {
   "claude-blog": 0,
   "anthropic-news": 0,
-  "apps-notes": 11,
+  "apps-notes": 12,
   "api-notes": 0,
   "claude-code": 0,
   "hackernews": 0,
