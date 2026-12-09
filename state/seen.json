@@ -2,6 +2,8 @@
  "seen": {
   "claude-blog": [
    "/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+   "/resources/articles/claude-tag-generally-available-in-slack",
+   "/resources/articles/workload-authorization-grant",
    "/resources/articles/intuit-quickbooks-in-claude",
    "/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
    "/resources/articles/understanding-the-business-value-of-claude-code",
@@ -141,6 +143,7 @@
    "August 1, 2025"
   ],
   "api-notes": [
+   "December 8, 2026",
    "December 4, 2026",
    "December 3, 2026",
    "December 1, 2026",
@@ -319,6 +322,7 @@
    "May 10, 2024"
   ],
   "claude-code": [
+   "v2.1.340",
    "v2.1.339",
    "v2.1.337",
    "v2.1.336",
@@ -361,7 +365,9 @@
    "v2.1.293"
   ],
   "hackernews": [
+   "50809071",
    "50788769",
+   "50812001",
    "50778976",
    "50775641",
    "50777628",
@@ -423,7 +429,7 @@
  "fails": {
   "claude-blog": 0,
   "anthropic-news": 0,
-  "apps-notes": 13,
+  "apps-notes": 14,
   "api-notes": 0,
   "claude-code": 0,
   "hackernews": 0,
