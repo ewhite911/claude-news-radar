@@ -2,6 +2,7 @@
  "seen": {
   "claude-blog": [
    "/resources/articles/explore-artifacts",
+   "/resources/articles/claude-duet-waitlist-lifted",
    "/resources/articles/async-tools",
    "/resources/articles/microsoft-purview-sensitivity-labels",
    "/resources/articles/claude-tag-generally-available-in-slack",
@@ -373,6 +374,8 @@
    "50809071",
    "50826435",
    "50825328",
+   "50835309",
+   "50829443",
    "50812001",
    "50809692",
    "50788769",
@@ -430,6 +433,7 @@
    "50307219"
   ],
   "pricing": [
+   "44d751a4a57d",
    "423da3ac0cb0",
    "c0bfc6565a30"
   ]
@@ -437,7 +441,7 @@
  "fails": {
   "claude-blog": 0,
   "anthropic-news": 0,
-  "apps-notes": 16,
+  "apps-notes": 17,
   "api-notes": 0,
   "claude-code": 0,
   "hackernews": 0,
