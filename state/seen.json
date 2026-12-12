@@ -2,6 +2,7 @@
  "seen": {
   "claude-blog": [
    "/resources/articles/explore-artifacts",
+   "/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
    "/resources/articles/claude-duet-waitlist-lifted",
    "/resources/articles/async-tools",
    "/resources/articles/microsoft-purview-sensitivity-labels",
@@ -148,6 +149,7 @@
    "August 1, 2025"
   ],
   "api-notes": [
+   "December 11, 2026",
    "December 10, 2026",
    "December 9, 2026",
    "December 8, 2026",
@@ -329,6 +331,7 @@
    "May 10, 2024"
   ],
   "claude-code": [
+   "v2.1.346",
    "v2.1.345",
    "v2.1.341",
    "v2.1.340",
@@ -374,12 +377,14 @@
    "v2.1.293"
   ],
   "hackernews": [
-   "50809071",
+   "50847550",
    "50826435",
+   "50855390",
+   "50859326",
    "50825328",
    "50835309",
-   "50847550",
    "50829443",
+   "50809071",
    "50812001",
    "50809692",
    "50788769",
@@ -445,7 +450,7 @@
  "fails": {
   "claude-blog": 0,
   "anthropic-news": 0,
-  "apps-notes": 18,
+  "apps-notes": 19,
   "api-notes": 0,
   "claude-code": 0,
   "hackernews": 0,
