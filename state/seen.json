@@ -1,10 +1,14 @@
 {
  "seen": {
   "claude-blog": [
-   "/resources/articles/explore-artifacts",
+   "/resources/articles/introducing-reseller-program",
+   "/resources/articles/auto-model-router",
+   "/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+   "/resources/articles/make-widgets",
    "/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
    "/resources/articles/claude-duet-waitlist-lifted",
    "/resources/articles/async-tools",
+   "/resources/articles/explore-artifacts",
    "/resources/articles/microsoft-purview-sensitivity-labels",
    "/resources/articles/claude-tag-generally-available-in-slack",
    "/resources/articles/workload-authorization-grant",
@@ -149,6 +153,7 @@
    "August 1, 2025"
   ],
   "api-notes": [
+   "December 14, 2026",
    "December 11, 2026",
    "December 10, 2026",
    "December 9, 2026",
@@ -331,6 +336,7 @@
    "May 10, 2024"
   ],
   "claude-code": [
+   "v2.1.347",
    "v2.1.346",
    "v2.1.345",
    "v2.1.341",
@@ -450,10 +456,10 @@
  "fails": {
   "claude-blog": 0,
   "anthropic-news": 0,
-  "apps-notes": 23,
+  "apps-notes": 24,
   "api-notes": 0,
   "claude-code": 0,
-  "hackernews": 0,
+  "hackernews": 1,
   "pricing": 0
  }
 }
