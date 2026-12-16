@@ -2,6 +2,8 @@
  "seen": {
   "claude-blog": [
    "/resources/articles/introducing-reseller-program",
+   "/resources/articles/claude-science-easier-to-use-and-share",
+   "/resources/articles/salesforce-in-claude",
    "/resources/articles/auto-model-router",
    "/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
    "/resources/articles/make-widgets",
@@ -55,6 +57,8 @@
   ],
   "anthropic-news": [
    "/news/joint-statement-cryptography",
+   "/news/disrupting-deceptive-recruitment-russia",
+   "/news/policy-principles-embedded-evaluators",
    "/news/risk-report-updates",
    "/news/joint-statement-post-quantum-cryptography",
    "/news/ipo-close",
@@ -153,6 +157,8 @@
    "August 1, 2025"
   ],
   "api-notes": [
+   "December 16, 2026",
+   "December 15, 2026",
    "December 14, 2026",
    "December 11, 2026",
    "December 10, 2026",
@@ -336,6 +342,7 @@
    "May 10, 2024"
   ],
   "claude-code": [
+   "v2.1.348",
    "v2.1.347",
    "v2.1.346",
    "v2.1.345",
@@ -383,6 +390,7 @@
    "v2.1.293"
   ],
   "hackernews": [
+   "50906767",
    "50855390",
    "50859326",
    "50847550",
@@ -456,10 +464,10 @@
  "fails": {
   "claude-blog": 0,
   "anthropic-news": 0,
-  "apps-notes": 24,
+  "apps-notes": 25,
   "api-notes": 0,
   "claude-code": 0,
-  "hackernews": 1,
+  "hackernews": 0,
   "pricing": 0
  }
 }
