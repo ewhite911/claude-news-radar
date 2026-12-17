@@ -349,6 +349,7 @@
    "May 10, 2024"
   ],
   "claude-code": [
+   "v2.1.351",
    "v2.1.350",
    "v2.1.349",
    "v2.1.348",
@@ -399,6 +400,7 @@
    "v2.1.293"
   ],
   "hackernews": [
+   "50927814",
    "50899093",
    "50906767",
    "50855390",
@@ -474,7 +476,7 @@
  "fails": {
   "claude-blog": 0,
   "anthropic-news": 0,
-  "apps-notes": 27,
+  "apps-notes": 28,
   "api-notes": 0,
   "claude-code": 0,
   "hackernews": 0,
