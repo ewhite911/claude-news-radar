@@ -401,7 +401,9 @@
   ],
   "hackernews": [
    "50927814",
+   "50924467",
    "50899093",
+   "50930674",
    "50906767",
    "50855390",
    "50859326",
@@ -476,7 +478,7 @@
  "fails": {
   "claude-blog": 0,
   "anthropic-news": 0,
-  "apps-notes": 28,
+  "apps-notes": 29,
   "api-notes": 0,
   "claude-code": 0,
   "hackernews": 0,
