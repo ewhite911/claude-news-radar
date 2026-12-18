@@ -16,6 +16,7 @@
    "/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests",
    "/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases",
    "/resources/articles/understanding-the-business-value-of-claude-code",
+   "/resources/articles/morgan-stanley-works-with-claude",
    "/resources/articles/how-t-mobile-uses-claude",
    "/resources/articles/salesforce-in-claude",
    "/resources/articles/introducing-reseller-program",
@@ -488,7 +489,7 @@
  "fails": {
   "claude-blog": 0,
   "anthropic-news": 0,
-  "apps-notes": 33,
+  "apps-notes": 34,
   "api-notes": 0,
   "claude-code": 0,
   "hackernews": 0,
