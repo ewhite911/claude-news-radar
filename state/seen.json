@@ -1,26 +1,28 @@
 {
  "seen": {
   "claude-blog": [
-   "/resources/articles/talk-instead-of-type",
+   "/resources/articles/seven-security-projects-defenders-start-now",
    "/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+   "/resources/articles/talk-instead-of-type",
    "/resources/articles/connect-plugins-with-claude-account",
    "/resources/articles/claude-for-microsoft-365-enterprise",
    "/resources/articles/claude-science-easier-to-use-and-share",
    "/resources/articles/how-teams-evaluate-new-models",
    "/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
    "/resources/articles/how-the-claude-code-team-uses-artifacts",
-   "/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+   "/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
    "/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
    "/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
    "/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai",
    "/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests",
-   "/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases",
    "/resources/articles/understanding-the-business-value-of-claude-code",
    "/resources/articles/morgan-stanley-works-with-claude",
    "/resources/articles/how-t-mobile-uses-claude",
    "/resources/articles/salesforce-in-claude",
    "/resources/articles/introducing-reseller-program",
    "/resources/articles/new-ways-to-build-with-claude-on-aws",
+   "/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+   "/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases",
    "/resources/articles/j-crew-style-advisor-with-claude",
    "/resources/articles/auto-model-router",
    "/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
@@ -70,6 +72,7 @@
   "anthropic-news": [
    "/news/risk-report-updates",
    "/news/joint-statement-cryptography",
+   "/news/expanding-safeguards-ai-research",
    "/news/model-hardware-standard-arm",
    "/news/disrupting-deceptive-recruitment-russia",
    "/news/policy-principles-embedded-evaluators",
@@ -170,6 +173,7 @@
    "August 1, 2025"
   ],
   "api-notes": [
+   "December 18, 2026",
    "December 17, 2026",
    "December 16, 2026",
    "December 15, 2026",
@@ -357,6 +361,7 @@
    "May 10, 2024"
   ],
   "claude-code": [
+   "v2.1.353",
    "v2.1.352",
    "v2.1.351",
    "v2.1.350",
@@ -412,7 +417,9 @@
    "50927814",
    "50938868",
    "50924467",
+   "50953345",
    "50930674",
+   "50958822",
    "50906767",
    "50899093",
    "50855390",
@@ -489,7 +496,7 @@
  "fails": {
   "claude-blog": 0,
   "anthropic-news": 0,
-  "apps-notes": 34,
+  "apps-notes": 35,
   "api-notes": 0,
   "claude-code": 0,
   "hackernews": 0,
