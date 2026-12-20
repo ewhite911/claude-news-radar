@@ -502,7 +502,7 @@
  "fails": {
   "claude-blog": 0,
   "anthropic-news": 0,
-  "apps-notes": 43,
+  "apps-notes": 44,
   "api-notes": 0,
   "claude-code": 0,
   "hackernews": 0,
