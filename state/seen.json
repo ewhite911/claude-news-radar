@@ -73,6 +73,7 @@
   "anthropic-news": [
    "/news/joint-statement-cryptography",
    "/news/updating-claudes-constitution",
+   "/news/piloting-a-speed-limit",
    "/news/expanding-safeguards-ai-research",
    "/news/model-hardware-standard-arm",
    "/news/disrupting-deceptive-recruitment-russia",
@@ -429,10 +430,10 @@
    "50976255",
    "50991352",
    "50983657",
-   "50958822",
    "50983734",
    "50964854",
    "50984921",
+   "50958822",
    "50953345",
    "50988103",
    "50938868",
@@ -515,7 +516,7 @@
  "fails": {
   "claude-blog": 0,
   "anthropic-news": 0,
-  "apps-notes": 48,
+  "apps-notes": 49,
   "api-notes": 0,
   "claude-code": 0,
   "hackernews": 0,
