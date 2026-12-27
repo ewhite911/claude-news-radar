@@ -539,7 +539,7 @@
  "fails": {
   "claude-blog": 0,
   "anthropic-news": 0,
-  "apps-notes": 72,
+  "apps-notes": 73,
   "api-notes": 0,
   "claude-code": 0,
   "hackernews": 0,
